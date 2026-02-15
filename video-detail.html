@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Detail - AI Learning Hub</title>
+
+    <!-- Font modern -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-sky-50 font-sans text-slate-800 selection:bg-cyan-200">
+    <!-- HEADER: Navbar sama seperti halaman utama -->
+    <header class="relative overflow-hidden">
+      <!-- Glow background -->
+      <div
+        class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_20%_0%,rgba(56,189,248,0.28),transparent_35%),radial-gradient(circle_at_80%_0%,rgba(99,102,241,0.2),transparent_30%)]"
+      ></div>
+
+      <!-- NAVBAR fixed -->
+      <nav
+        class="fixed inset-x-0 top-0 z-50 border-b border-sky-200 bg-white/90 backdrop-blur-md"
+      >
+        <div
+          class="mx-auto flex w-[92%] max-w-7xl items-center justify-between py-3"
+        >
+          <a
+            href="index.html"
+            class="text-lg font-bold tracking-wide text-sky-700 md:text-xl"
+            >AI Learning Hub</a
+          >
+
+          <!-- Menu desktop -->
+          <ul class="hidden items-center gap-2 md:flex">
+            <li>
+              <a
+                href="index.html#home"
+                class="rounded-lg px-4 py-2 text-slate-700 transition hover:bg-sky-500/15 hover:text-sky-700"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#videos"
+                class="rounded-lg px-4 py-2 text-slate-700 transition hover:bg-sky-500/15 hover:text-sky-700"
+                >Videos</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#about"
+                class="rounded-lg px-4 py-2 text-slate-700 transition hover:bg-sky-500/15 hover:text-sky-700"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#contact"
+                class="rounded-lg px-4 py-2 text-slate-700 transition hover:bg-sky-500/15 hover:text-sky-700"
+                >Contact</a
+              >
+            </li>
+          </ul>
+
+          <!-- Menu mobile -->
+          <details class="md:hidden">
+            <summary
+              class="cursor-pointer list-none rounded-lg border border-sky-300 px-3 py-2 text-sm text-slate-700"
+            >
+              Menu
+            </summary>
+            <ul
+              class="absolute right-4 mt-2 w-44 space-y-1 rounded-xl border border-sky-200 bg-white p-2 shadow-xl"
+            >
+              <li>
+                <a
+                  href="index.html#home"
+                  class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-sky-500/15"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#videos"
+                  class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-sky-500/15"
+                  >Videos</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#about"
+                  class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-sky-500/15"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="index.html#contact"
+                  class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-sky-500/15"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </details>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN: Konten detail video -->
+    <main class="mx-auto w-[92%] max-w-7xl pb-16 pt-32">
+      <!-- SECTION DETAIL VIDEO -->
+      <section class="grid gap-8 lg:grid-cols-3">
+        <!-- Area utama video -->
+        <article class="lg:col-span-2">
+          <div
+            class="overflow-hidden rounded-2xl border border-sky-200 bg-white p-4 md:p-6"
+          >
+            <!-- Video player utama -->
+            <div class="overflow-hidden rounded-xl bg-slate-100">
+              <iframe
+                src="https://player.cloudinary.com/embed/?cloud_name=dhehjdwwm&public_id=AI_Education__Generative_AI_the_Future_of_Critical_Thinking_bhajes"
+                width="100%"
+                height="360"
+                style="aspect-ratio: 16 / 9"
+                allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+                allowfullscreen
+                frameborder="0"
+              >
+              </iframe>
+            </div>
+
+            <!-- Informasi video -->
+            <h1 class="mt-5 text-3xl font-bold text-sky-700">Pengenalan AI</h1>
+            <p class="mt-3 text-slate-600">
+              Video ini membahas konsep dasar Artificial Intelligence, sejarah
+              perkembangannya, serta contoh penerapan AI dalam kehidupan
+              sehari-hari seperti asisten virtual, sistem rekomendasi, dan
+              otomasi industri.
+            </p>
+
+            <!-- Metadata video -->
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span
+                class="rounded-full border border-cyan-400/35 bg-cyan-400/10 px-3 py-1 text-sky-700"
+                >Durasi: 12:40</span
+              >
+              <span
+                class="rounded-full border border-indigo-300 bg-indigo-50 px-3 py-1 text-indigo-700"
+                >Kategori: Fundamental AI</span
+              >
+              <span
+                class="rounded-full border border-violet-300 bg-violet-50 px-3 py-1 text-violet-700"
+                >Level: Pemula</span
+              >
+            </div>
+          </div>
+
+          <!-- SECTION Rekomendasi video -->
+          <section class="mt-8">
+            <h2 class="text-2xl font-bold">
+              Video Lainnya yang Direkomendasikan
+            </h2>
+
+            <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <!-- Card rekomendasi 1 -->
+              <article>
+                <a
+                  href="video-detail.html#machine-learning"
+                  class="group block overflow-hidden rounded-xl border border-sky-200 bg-white transition hover:scale-[1.02] hover:shadow-lg hover:shadow-sky-300/60"
+                >
+                  <img
+                    src="https://res.cloudinary.com/dhehjdwwm/image/upload/v1771113557/maxresdefault_1_bufnc7.jpg"
+                    alt="Machine Learning"
+                    class="h-32 w-full object-cover"
+                  />
+                  <div class="p-3">
+                    <h3 class="font-semibold text-sky-700">Machine Learning</h3>
+                  </div>
+                </a>
+              </article>
+
+              <!-- Card rekomendasi 2 -->
+              <article>
+                <a
+                  href="video-detail.html#deep-learning"
+                  class="group block overflow-hidden rounded-xl border border-sky-200 bg-white transition hover:scale-[1.02] hover:shadow-lg hover:shadow-sky-300/60"
+                >
+                  <img
+                    src="https://res.cloudinary.com/dhehjdwwm/image/upload/v1771113544/maxresdefault_2_w0wfvj.jpg"
+                    alt="Deep Learning"
+                    class="h-32 w-full object-cover"
+                  />
+                  <div class="p-3">
+                    <h3 class="font-semibold text-sky-700">Deep Learning</h3>
+                  </div>
+                </a>
+              </article>
+
+              <!-- Card rekomendasi 3 -->
+              <article>
+                <a
+                  href="video-detail.html#ai-bisnis"
+                  class="group block overflow-hidden rounded-xl border border-sky-200 bg-white transition hover:scale-[1.02] hover:shadow-lg hover:shadow-sky-300/60"
+                >
+                  <img
+                    src="https://res.cloudinary.com/dhehjdwwm/image/upload/v1771113544/maxresdefault_4_dj5amn.jpg"
+                    alt="AI dalam Bisnis"
+                    class="h-32 w-full object-cover"
+                  />
+                  <div class="p-3">
+                    <h3 class="font-semibold text-sky-700">AI dalam Bisnis</h3>
+                  </div>
+                </a>
+              </article>
+            </div>
+          </section>
+        </article>
+
+        <!-- ASIDE: Tips dan topik terkait -->
+        <aside class="h-fit rounded-2xl border border-sky-200 bg-white p-5">
+          <h2 class="text-xl font-bold">Tips Belajar AI</h2>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-600">
+            <li>Pelajari konsep dasar sebelum masuk ke model kompleks.</li>
+            <li>Praktikkan langsung dengan dataset kecil.</li>
+            <li>Konsisten jadwalkan waktu belajar mingguan.</li>
+          </ul>
+
+          <h3 class="mt-6 text-lg font-semibold text-sky-700">
+            Related Topics
+          </h3>
+          <div class="mt-3 flex flex-wrap gap-2 text-xs">
+            <span
+              class="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-sky-700"
+              >Data Science</span
+            >
+            <span
+              class="rounded-full border border-indigo-300 bg-indigo-50 px-3 py-1 text-indigo-700"
+              >Neural Network</span
+            >
+            <span
+              class="rounded-full border border-violet-300 bg-violet-50 px-3 py-1 text-violet-700"
+              >Python AI</span
+            >
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <!-- FOOTER: Sama seperti halaman utama -->
+    <footer
+      class="border-t border-sky-200 bg-white py-6 text-center text-sm text-slate-600"
+    >
+      <p>
+        &copy; 2026 AI Learning Hub. Dibuat oleh Mahasiswa Pemrograman Website.
+      </p>
+    </footer>
+  </body>
+</html>
